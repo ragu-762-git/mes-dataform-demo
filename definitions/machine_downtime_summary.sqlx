@@ -1,0 +1,12 @@
+config{
+    type:"table",
+    schema:"mes_demo"
+}
+
+
+select 
+machine_id, 
+status, 
+sum(downtime) as total_downtime
+FROM ${ref("clean_machine_logs")}
+Group by machine_id

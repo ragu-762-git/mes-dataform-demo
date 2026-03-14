@@ -1,0 +1,11 @@
+config {
+    type:"view",
+    schema:"mes_demo"
+}
+
+
+select 
+machine_id,
+total_downtime
+From ${ref("machine_downtime_summary")}
+order by total_downtime desc

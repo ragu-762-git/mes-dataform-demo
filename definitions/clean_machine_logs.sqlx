@@ -1,0 +1,12 @@
+config {
+    type:"table",
+    schema:"mes_demo"
+}
+
+SELECT 
+machine_id,
+status, 
+downtime,
+timestamp
+from mes_demo.raw_machine_logs
+where machine_id IS NOT NULL    
